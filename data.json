@@ -1,0 +1,182 @@
+[
+  {
+    "name": "Cappuccino",
+    "description": "Smooth and creamy coffee",
+    "price": 150,
+    "sugarLevel": "Medium",
+    "imageUrl": "https://res.cloudinary.com/dxkrv7iiz/image/upload/v1761636588/man-person-making-latte-art-600nw-2288027387_rwwzcs.jpg",
+    "available": true,
+    "createdAt": "2025-10-28T06:57:17.953+00:00"
+  },
+  {
+    "name": "Espresso",
+    "description": "Strong black coffee made with rich espresso beans",
+    "price": 120,
+    "sugarLevel": "No Sugar",
+    "imageUrl": "https://res.cloudinary.com/dxkrv7iiz/image/upload/v1761636618/cup-of-cafe-latte-with-coffee-beans-and-cinnamon-sticks_xnti99.jpg",
+    "available": true,
+    "createdAt": "2025-10-28T06:57:17.953+00:00"
+  },
+  {
+    "name": "Latte",
+    "description": "Classic latte with steamed milk and smooth foam",
+    "price": 160,
+    "sugarLevel": "Low",
+    "imageUrl": "https://res.cloudinary.com/dxkrv7iiz/image/upload/v1761636641/howtocappuccino3_kivjcu.jpg",
+    "available": true,
+    "createdAt": "2025-10-28T06:57:17.953+00:00"
+  },
+  {
+    "name": "Mocha",
+    "description": "Rich chocolate flavored coffee drink",
+    "price": 170,
+    "sugarLevel": "High",
+    "imageUrl": "https://res.cloudinary.com/dxkrv7iiz/image/upload/v1761636668/cup-coffee-with-heart-drawn-foam_1286-70_ohwh5p.jpg",
+    "available": true,
+    "createdAt": "2025-10-28T06:57:17.953+00:00"
+  },
+  {
+    "name": "Americano",
+    "description": "Espresso diluted with hot water for a light flavor",
+    "price": 130,
+    "sugarLevel": "No Sugar",
+    "imageUrl": "https://res.cloudinary.com/dxkrv7iiz/image/upload/v1761636698/Partners-Cappuccino-FT-BLOG0523-d2eed8fcd48d464282176339908662f7_vqwycs.jpg",
+    "available": true,
+    "createdAt": "2025-10-28T06:57:17.953+00:00"
+  },
+  {
+    "name": "Macchiato",
+    "description": "Espresso topped with foamed milk",
+    "price": 140,
+    "sugarLevel": "Low",
+    "imageUrl": "https://res.cloudinary.com/dxkrv7iiz/image/upload/v1761636724/coffee-cup-cappuccino-600nw-281119871_dzulp2.jpg",
+    "available": true,
+    "createdAt": "2025-10-28T06:57:17.953+00:00"
+  },
+  {
+    "name": "Flat White",
+    "description": "Smooth velvety coffee with micro-foam milk",
+    "price": 155,
+    "sugarLevel": "Medium",
+    "imageUrl": "https://res.cloudinary.com/dxkrv7iiz/image/upload/v1761636742/cup-cappuccino-coffee-on-wooden-260nw-1074209732_ndd5vb.jpg",
+    "available": true,
+    "createdAt": "2025-10-28T06:57:17.953+00:00"
+  },
+  {
+    "name": "Iced Latte",
+    "description": "Chilled espresso with cold milk and ice",
+    "price": 170,
+    "sugarLevel": "High",
+    "imageUrl": "https://res.cloudinary.com/dxkrv7iiz/image/upload/v1761636799/Dulce-de-Leche-Latte-Recipe_qovuio.jpg",
+    "available": true,
+    "createdAt": "2025-10-28T06:57:17.953+00:00"
+  },
+  {
+    "name": "Cold Brew",
+    "description": "Slow brewed coffee with less acidity",
+    "price": 180,
+    "sugarLevel": "No Sugar",
+    "imageUrl": "https://res.cloudinary.com/dxkrv7iiz/image/upload/v1761636818/images_jqitfl.jpg",
+    "available": true,
+    "createdAt": "2025-10-28T06:57:17.953+00:00"
+  },
+  {
+    "name": "Filter Coffee",
+    "description": "South Indian traditional filter coffee",
+    "price": 100,
+    "sugarLevel": "High",
+    "imageUrl": "https://res.cloudinary.com/dxkrv7iiz/image/upload/v1761636870/Dulce-de-Leche-Latte-Recipe_mbxfku.jpg",
+    "available": true,
+    "createdAt": "2025-10-28T06:57:17.953+00:00"
+  },
+  {
+    "name": "Caramel Latte",
+    "description": "Sweet caramel flavored latte with foam",
+    "price": 180,
+    "sugarLevel": "High",
+    "imageUrl": "https://res.cloudinary.com/dxkrv7iiz/image/upload/v1761636922/mocha-latte-13_mgsty2.jpg",
+    "available": true,
+    "createdAt": "2025-10-28T06:57:17.953+00:00"
+  },
+  {
+    "name": "Vanilla Latte",
+    "description": "Smooth latte infused with vanilla flavor",
+    "price": 175,
+    "sugarLevel": "Medium",
+    "imageUrl": "https://res.cloudinary.com/dxkrv7iiz/image/upload/v1761636842/images_clfo7p.jpg",
+    "available": true,
+    "createdAt": "2025-10-28T06:57:17.953+00:00"
+  },
+  {
+    "name": "Hazelnut Cappuccino",
+    "description": "Cappuccino blended with hazelnut syrup",
+    "price": 175,
+    "sugarLevel": "Medium",
+    "imageUrl": "https://res.cloudinary.com/dxkrv7iiz/image/upload/v1761636892/96629-cafe-latte-ddmfs-hero-4x3-0288359d9c37485fa69afe5369dbcf2e_qlji7g.jpg",
+    "available": true,
+    "createdAt": "2025-10-28T06:57:17.953+00:00"
+  },
+  {
+    "name": "Affogato",
+    "description": "Vanilla ice cream topped with hot espresso",
+    "price": 190,
+    "sugarLevel": "Medium",
+    "imageUrl": "https://res.cloudinary.com/dxkrv7iiz/image/upload/v1761636944/260904_HomemadeCaramelLatte_ddmfs_3x4_3967-de97df91d502475982fe4ae9299bcf3b_wnqe4j.jpg",
+    "available": true,
+    "createdAt": "2025-10-28T06:57:17.953+00:00"
+  },
+  {
+    "name": "Irish Coffee",
+    "description": "Coffee mixed with Irish whiskey and cream",
+    "price": 200,
+    "sugarLevel": "Medium",
+    "imageUrl": "https://res.cloudinary.com/dxkrv7iiz/image/upload/v1761636973/caramel-latte-4_wcnx0s.jpg",
+    "available": true,
+    "createdAt": "2025-10-28T06:57:17.953+00:00"
+  },
+  {
+    "name": "Black Coffee",
+    "description": "Pure coffee without milk or sugar",
+    "price": 100,
+    "sugarLevel": "No Sugar",
+    "imageUrl": "https://res.cloudinary.com/dxkrv7iiz/image/upload/v1761636922/mocha-latte-13_mgsty2.jpg",
+    "available": true,
+    "createdAt": "2025-10-28T06:57:17.953+00:00"
+  },
+  {
+    "name": "Turkish Coffee",
+    "description": "Strong traditional Turkish-style coffee",
+    "price": 150,
+    "sugarLevel": "Medium",
+    "imageUrl": "https://res.cloudinary.com/dxkrv7iiz/image/upload/v1761636742/cup-cappuccino-coffee-on-wooden-260nw-1074209732_ndd5vb.jpg",
+    "available": true,
+    "createdAt": "2025-10-28T06:57:17.953+00:00"
+  },
+  {
+    "name": "Honey Almond Latte",
+    "description": "Latte made with almond milk and honey",
+    "price": 175,
+    "sugarLevel": "Low",
+    "imageUrl": "https://res.cloudinary.com/dxkrv7iiz/image/upload/v1761636698/Partners-Cappuccino-FT-BLOG0523-d2eed8fcd48d464282176339908662f7_vqwycs.jpg",
+    "available": true,
+    "createdAt": "2025-10-28T06:57:17.953+00:00"
+  },
+  {
+    "name": "Coconut Cold Brew",
+    "description": "Cold brew coffee with coconut milk flavor",
+    "price": 190,
+    "sugarLevel": "Medium",
+    "imageUrl": "https://res.cloudinary.com/dxkrv7iiz/image/upload/v1761636641/howtocappuccino3_kivjcu.jpg",
+    "available": true,
+    "createdAt": "2025-10-28T06:57:17.953+00:00"
+  },
+  {
+    "name": "Peppermint Mocha",
+    "description": "Chocolate and peppermint flavored festive coffee",
+    "price": 185,
+    "sugarLevel": "High",
+    "imageUrl": "https://res.cloudinary.com/dxkrv7iiz/image/upload/v1761636588/man-person-making-latte-art-600nw-2288027387_rwwzcs.jpg",
+    "available": true,
+    "createdAt": "2025-10-28T06:57:17.953+00:00"
+  }
+]
